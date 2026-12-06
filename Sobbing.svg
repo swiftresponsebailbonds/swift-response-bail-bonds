@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 360" role="img" aria-label="Swift Response Bail Bonds shield logo">
+  <path d="M150 12 270 58v92c0 93-49 154-120 194C79 304 30 243 30 150V58Z" fill="#10233f" stroke="#d7ad60" stroke-width="10"/>
+  <path d="M150 32 248 68v79c0 74-37 128-98 166-61-38-98-92-98-166V68Z" fill="none" stroke="#fff" stroke-width="3"/>
+  <path d="M150 128 94 96l18 42-52-15 48 43-39 10 62 16 19 62 19-62 62-16-39-10 48-43-52 15 18-42Z" fill="#d7ad60"/>
+  <circle cx="150" cy="194" r="38" fill="#10233f" stroke="#fff" stroke-width="5"/>
+  <path d="M150 156a38 38 0 1 1-30 61l7-8a29 29 0 1 0 23-44Z" fill="#d7ad60"/>
+  <path d="M150 156v38l27 27" fill="none" stroke="#d7ad60" stroke-width="7"/>
+  <rect x="49" y="252" width="202" height="48" rx="6" fill="#d7ad60"/>
+  <text x="150" y="272" fill="#10233f" text-anchor="middle" font-family="Arial, sans-serif" font-weight="800" font-size="16">ALWAYS AT</text>
+  <text x="150" y="290" fill="#10233f" text-anchor="middle" font-family="Arial, sans-serif" font-weight="800" font-size="16">YOUR CALL</text>
+</svg>

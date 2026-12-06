@@ -1,0 +1,507 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10233f">
+  <meta name="description" content="Swift Response Bail Bonds provides 24/7 assistance in Texas and select service areas across the United States.">
+  <title>Swift Response Bail Bonds | 24/7 Assistance</title>
+  <style>
+    :root {
+      --navy: #10233f;
+      --navy-dark: #09182b;
+      --gold: #d7ad60;
+      --light: #f4f6f9;
+      --ink: #172235;
+      --muted: #657186;
+      --white: #ffffff;
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--ink);
+      line-height: 1.6;
+    }
+
+    a { color: inherit; }
+
+    .container {
+      width: min(1120px, calc(100% - 40px));
+      margin: auto;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: var(--navy);
+      border-bottom: 3px solid var(--gold);
+      color: var(--white);
+    }
+
+    .header-inner {
+      min-height: 84px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      color: var(--white);
+      text-decoration: none;
+      font-weight: 900;
+      line-height: 1.05;
+    }
+
+    .brand img {
+      width: 58px;
+      height: 58px;
+    }
+
+    .brand span {
+      display: block;
+      color: var(--gold);
+      font-size: 13px;
+      letter-spacing: 2px;
+      margin-top: 5px;
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+
+    nav a {
+      text-decoration: none;
+      font-size: 15px;
+    }
+
+    nav a:hover { color: var(--gold); }
+
+    .language-button,
+    .button {
+      border: 0;
+      border-radius: 5px;
+      padding: 11px 17px;
+      background: var(--gold);
+      color: var(--navy-dark);
+      font: inherit;
+      font-weight: 800;
+      text-decoration: none;
+      cursor: pointer;
+    }
+
+    .language-button:hover,
+    .button:hover { filter: brightness(1.08); }
+
+    .hero {
+      min-height: 520px;
+      display: flex;
+      align-items: center;
+      color: var(--white);
+      background:
+        linear-gradient(110deg, rgba(9,24,43,.98), rgba(16,35,63,.82)),
+        #10233f;
+    }
+
+    .hero-content { max-width: 760px; }
+
+    .eyebrow {
+      color: var(--gold);
+      font-size: 14px;
+      font-weight: 900;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 12px 0 18px;
+      font-size: clamp(42px, 7vw, 72px);
+      line-height: 1.05;
+    }
+
+    .hero p {
+      max-width: 650px;
+      color: #e5ebf3;
+      font-size: 18px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 28px;
+    }
+
+    .button.secondary {
+      background: transparent;
+      color: var(--white);
+      border: 1px solid #aebbd0;
+    }
+
+    section { padding: 70px 0; }
+
+    .soft { background: var(--light); }
+
+    h2 {
+      margin: 0 0 12px;
+      color: var(--navy);
+      font-size: clamp(30px, 5vw, 42px);
+      line-height: 1.15;
+    }
+
+    .intro {
+      max-width: 720px;
+      color: var(--muted);
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+      margin-top: 30px;
+    }
+
+    .card {
+      padding: 24px;
+      background: var(--white);
+      border: 1px solid #dde4ec;
+      border-radius: 8px;
+    }
+
+    .card h3 {
+      margin: 0 0 8px;
+      color: var(--navy);
+    }
+
+    .card p {
+      margin: 0;
+      color: var(--muted);
+    }
+
+    .states {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: 26px 0;
+    }
+
+    .state {
+      padding: 8px 14px;
+      border: 1px solid #cbd4df;
+      border-radius: 30px;
+      background: var(--white);
+      font-weight: 800;
+    }
+
+    .notice {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .contact-box {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 30px;
+      padding: 32px;
+      border-radius: 9px;
+      background: var(--navy);
+      color: var(--white);
+    }
+
+    .contact-box h2 { color: var(--white); }
+
+    .contact-box p {
+      margin: 7px 0;
+      color: #dde5ef;
+    }
+
+    footer {
+      padding: 28px 0;
+      background: var(--navy-dark);
+      color: #dbe4ef;
+      font-size: 14px;
+    }
+
+    .footer-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .floating-call {
+      display: none;
+    }
+
+    @media (max-width: 760px) {
+      .container { width: min(100% - 28px, 1120px); }
+
+      .header-inner {
+        min-height: 76px;
+        padding: 10px 0;
+      }
+
+      .brand img {
+        width: 48px;
+        height: 48px;
+      }
+
+      nav { gap: 10px; }
+
+      nav a:not(.button) { display: none; }
+
+      .hero {
+        min-height: 480px;
+        padding: 50px 0;
+      }
+
+      .cards { grid-template-columns: 1fr; }
+
+      .contact-box {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+
+      .floating-call {
+        position: fixed;
+        left: 12px;
+        right: 12px;
+        bottom: 12px;
+        z-index: 30;
+        display: block;
+        text-align: center;
+        box-shadow: 0 6px 20px rgba(0,0,0,.25);
+      }
+    }
+
+    @media (max-width: 440px) {
+      .brand strong { font-size: 14px; }
+
+      .brand span {
+        font-size: 10px;
+        letter-spacing: 1.5px;
+      }
+
+      .language-button {
+        padding: 8px 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container header-inner">
+      <a class="brand" href="#" aria-label="Swift Response Bail Bonds home">
+        <img src="logo.svg" alt="Swift Response Bail Bonds shield logo">
+        <div>
+          SWIFT RESPONSE
+          <span>BAIL BONDS</span>
+        </div>
+      </a>
+
+      <nav aria-label="Main navigation">
+        <a href="#services" data-en="How We Help" data-es="Cómo ayudamos">How We Help</a>
+        <a href="#areas" data-en="Service Areas" data-es="Zonas de servicio">Service Areas</a>
+        <a href="#contact" data-en="Contact" data-es="Contacto">Contact</a>
+        <button class="language-button" id="language-toggle" type="button" aria-label="Cambiar idioma">Español</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-content">
+        <div class="eyebrow" data-en="Available 24 hours · 365 days"
+             data-es="Disponibles 24 horas · 365 días">
+          Available 24 hours · 365 days
+        </div>
+
+        <h1 data-en="Swift Response.<br>Clear Support."
+            data-es="Respuesta rápida.<br>Apoyo claro.">
+          Swift Response.<br>Clear Support.
+        </h1>
+
+        <p data-en="When you have questions about the bail process, contact our team for information about next steps and service availability."
+           data-es="Si tiene preguntas sobre el proceso de fianza, comuníquese con nuestro equipo para obtener información sobre los próximos pasos y la disponibilidad del servicio.">
+          When you have questions about the bail process, contact our team for information about next steps and service availability.
+        </p>
+
+        <div class="hero-actions">
+          <a class="button" href="tel:+17134241198"
+             data-en="Call 713-424-1198"
+             data-es="Llame al 713-424-1198">
+            Call 713-424-1198
+          </a>
+          <a class="button secondary" href="#contact"
+             data-en="Contact Our Team"
+             data-es="Contacte a nuestro equipo">
+            Contact Our Team
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="services">
+      <div class="container">
+        <h2 data-en="Here when you need information"
+            data-es="Aquí cuando necesita información">
+          Here when you need information
+        </h2>
+
+        <p class="intro"
+           data-en="Our team is available around the clock to answer questions, explain general steps, and help you understand what information may be needed. Every situation is different."
+           data-es="Nuestro equipo está disponible a toda hora para responder preguntas, explicar los pasos generales y ayudarle a entender qué información podría necesitarse. Cada situación es diferente.">
+          Our team is available around the clock to answer questions, explain general steps, and help you understand what information may be needed. Every situation is different.
+        </p>
+
+        <div class="cards">
+          <article class="card">
+            <h3 data-en="24/7 availability" data-es="Disponibilidad 24/7">
+              24/7 availability
+            </h3>
+            <p data-en="Reach out any time, day or night, including holidays."
+               data-es="Comuníquese en cualquier momento, de día o de noche, incluso durante días festivos.">
+              Reach out any time, day or night, including holidays.
+            </p>
+          </article>
+
+          <article class="card">
+            <h3 data-en="English and Spanish"
+                data-es="Inglés y español">
+              English and Spanish
+            </h3>
+            <p data-en="Our team can assist in English or Spanish."
+               data-es="Nuestro equipo puede ayudarle en inglés o español.">
+              Our team can assist in English or Spanish.
+            </p>
+          </article>
+
+          <article class="card">
+            <h3 data-en="Payment options" data-es="Opciones de pago">
+              Payment options
+            </h3>
+            <p data-en="Mobile banking apps and cryptocurrency may be available. Ask your bonding agent which payment options are available for your location and situation."
+               data-es="Puede haber aplicaciones bancarias móviles y criptomonedas disponibles. Pregunte a su agente de fianzas qué opciones de pago están disponibles para su ubicación y situación.">
+              Mobile banking apps and cryptocurrency may be available. Ask your bonding agent which payment options are available for your location and situation.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="areas" class="soft">
+      <div class="container">
+        <h2 data-en="Service Areas" data-es="Zonas de servicio">
+          Service Areas
+        </h2>
+
+        <p class="intro"
+           data-en="Our national headquarters is in Houston, Texas. Contact us to confirm current service availability and requirements in your area."
+           data-es="Nuestra sede nacional está en Houston, Texas. Comuníquese con nosotros para confirmar la disponibilidad y los requisitos actuales en su zona.">
+          Our national headquarters is in Houston, Texas. Contact us to confirm current service availability and requirements in your area.
+        </p>
+
+        <div class="states" aria-label="Service area states">
+          <span class="state">Texas</span>
+          <span class="state">New York</span>
+          <span class="state">Colorado</span>
+          <span class="state">Ohio</span>
+          <span class="state">Oregon</span>
+          <span class="state">Hawaii</span>
+        </div>
+
+        <p class="notice"
+           data-en="Bail rules, availability, fees, and payment methods vary by location and case. Contact us for information specific to your situation. This website is for general information and is not legal advice."
+           data-es="Las reglas de fianzas, la disponibilidad, las tarifas y los métodos de pago varían según la ubicación y el caso. Comuníquese con nosotros para obtener información específica. Este sitio ofrece información general y no constituye asesoría legal.">
+          Bail rules, availability, fees, and payment methods vary by location and case. Contact us for information specific to your situation. This website is for general information and is not legal advice.
+        </p>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container">
+        <div class="contact-box">
+          <div>
+            <h2 data-en="Contact Swift Response"
+                data-es="Comuníquese con Swift Response">
+              Contact Swift Response
+            </h2>
+
+            <p data-en="National Headquarters · Houston, Texas"
+               data-es="Sede nacional · Houston, Texas">
+              National Headquarters · Houston, Texas
+            </p>
+
+            <p>801 Louisiana St., Suite 300<br>Houston, TX 77002</p>
+            <p>Email:
+              <a href="mailto:swiftresponse.bailbonds@gmail.com">
+                swiftresponse.bailbonds@gmail.com
+              </a>
+            </p>
+            <p data-en="Available 24/7/365"
+               data-es="Disponible 24/7/365">
+              Available 24/7/365
+            </p>
+          </div>
+
+          <a class="button" href="tel:+17134241198"
+             data-en="Call 713-424-1198"
+             data-es="Llame al 713-424-1198">
+            Call 713-424-1198
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-row">
+      <span>© <span id="year"></span> Swift Response Bail Bonds</span>
+      <span data-en="General information only; not legal advice."
+            data-es="Solo información general; no constituye asesoría legal.">
+        General information only; not legal advice.
+      </span>
+    </div>
+  </footer>
+
+  <a class="button floating-call" href="tel:+17134241198"
+     data-en="Call 713-424-1198"
+     data-es="Llame al 713-424-1198">
+    Call 713-424-1198
+  </a>
+
+  <script>
+    const toggle = document.getElementById("language-toggle");
+    let language = "en";
+
+    toggle.addEventListener("click", () => {
+      language = language === "en" ? "es" : "en";
+      document.documentElement.lang = language;
+
+      document.querySelectorAll("[data-en]").forEach((element) => {
+        element.innerHTML = element.dataset[language];
+      });
+
+      toggle.textContent = language === "en" ? "Español" : "English";
+      toggle.setAttribute(
+        "aria-label",
+        language === "en" ? "Cambiar idioma" : "Change language"
+      );
+    });
+
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
